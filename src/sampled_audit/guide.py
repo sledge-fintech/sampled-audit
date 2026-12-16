@@ -1,2 +1,2 @@
 def scope():
-    return ["vault", "relayer"]
+    return ["vault", "relayer", "recovery"]
